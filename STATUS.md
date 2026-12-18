@@ -1,13 +1,13 @@
 # Thalamic / PLEXUS — STATUS
 
 Status: infra
-Last Updated: 2026-12-17
-Last Recorded: wo-20261217-b6895c8a — x402 library: fix adapters
+Last Updated: 2026-12-18
+Last Recorded: wo-20261218-46512bcf — x402 library: fix adapters
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-17T20:08:59.247Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-18T19:56:15.775Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** thalamic (Thalamic / PLEXUS, infra)
 
@@ -142,6 +142,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-18 `wo-20261218-46512bcf` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#28](https://github.com/duke-of-beans/plexus-private/pull/28) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-17 `wo-20261217-b6895c8a` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#27](https://github.com/duke-of-beans/plexus-private/pull/27) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-15 `wo-20261215-6b1a041f` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#26](https://github.com/duke-of-beans/plexus-private/pull/26) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-14 `wo-20261214-10628310` **Unplanned: x402 pricing: 121 prices to market** (thalamic) — [duke-of-beans/plexus-private#25](https://github.com/duke-of-beans/plexus-private/pull/25) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
@@ -151,5 +152,5 @@ None.
 - 2026-12-12 `wo-20261204-13b008d9` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#21](https://github.com/duke-of-beans/plexus-private/pull/21) · merged, checks green, deployed
 - 2026-12-12 `wo-20261206-4695383e` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#22](https://github.com/duke-of-beans/plexus-private/pull/22) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261204-13b008d9 wo-20261206-4695383e wo-20261207-8977ddde wo-20261212-2fa6dae1 wo-20261214-10628310 wo-20261214-291736bf wo-20261215-6b1a041f wo-20261217-b6895c8a -->
+<!-- work-orders:recorded wo-20261204-13b008d9 wo-20261206-4695383e wo-20261207-8977ddde wo-20261212-2fa6dae1 wo-20261214-10628310 wo-20261214-291736bf wo-20261215-6b1a041f wo-20261217-b6895c8a wo-20261218-46512bcf -->
 <!-- work-orders:end -->
