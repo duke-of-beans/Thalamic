@@ -1,13 +1,13 @@
 # Thalamic / PLEXUS — STATUS
 
 Status: infra
-Last Updated: 2026-12-19
-Last Recorded: wo-20261201-d28b1749 — x402 library: fix adapters
+Last Updated: 2026-12-21
+Last Recorded: wo-20261221-3206309c — x402 library: fix adapters
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-19T21:46:34.347Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-21T07:01:23.082Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** thalamic (Thalamic / PLEXUS, infra)
 
@@ -19,108 +19,37 @@ Nothing.
 
 | Order | Project | State | Title | Updated |
 |---|---|---|---|---|
-| `wo-20261219-9674e902` | thalamic | drafted | Yokoten: environment fix from gregore | 2026-12-19 |
-| `wo-20261216-8f08c8d3` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-0202f670` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-540e0f1e` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-6b753f1b` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-011923b7` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-5b4247f4` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-f9450b1c` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-90744fab` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-b1d13a16` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-8f1a41ce` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-a3064878` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-88405f6d` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-6b6fb7c0` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-7647fa43` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-c061463c` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-e9f790a3` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-741f2e91` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-2afee8da` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-9e77f06e` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-f702a906` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-8161fe01` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-195326fd` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-139e4a1a` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-2ff2f5ab` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-9220d22a` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-7e118970` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-1a43c7fd` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-5886c904` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-641c72a5` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-598649ec` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-b0a11f0b` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261216-bc4d4cc7` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
-| `wo-20261215-706ae7c2` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-0078d939` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-04b10abc` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-1797fb9d` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-0b8a3c9c` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-40159b30` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-ae599b4f` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-1d41cdbf` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-1ad8ae4a` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-cf2bc93c` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-d1f61345` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-d617032f` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-fd30fad9` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-56342125` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-5316a369` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-f43e763a` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-4a52d43e` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-42501696` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-79638e80` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-1439b82d` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-0984e29b` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-cd5ecb95` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-84d89eb6` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-1593b10e` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-1ad473f5` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-60db3578` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-cfb0a1e7` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-6d80e0b3` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-cff696d4` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-b502437b` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-54aa9f51` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-36330a1b` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-1a7c0454` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-f27b1ae9` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-9ea1872e` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-5e904aea` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-432398d7` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-94a1ce3f` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-1f7f8c1e` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-55826094` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-ffb49af6` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261215-835d6615` | thalamic | drafted | x402 library: fix adapters | 2026-12-15 |
-| `wo-20261214-614cfd2c` | thalamic | drafted | x402 library: fix adapters | 2026-12-14 |
-| `wo-20261214-194c2eec` | thalamic | drafted | x402 library: fix adapters | 2026-12-14 |
-| `wo-20261214-f113b7df` | thalamic | drafted | x402 library: fix adapters | 2026-12-14 |
-| `wo-20261214-1af45ee2` | thalamic | drafted | x402 library: fix adapters | 2026-12-14 |
-| `wo-20261214-956ecf00` | thalamic | drafted | x402 library: fix adapters | 2026-12-14 |
-| `wo-20261214-245953dc` | thalamic | drafted | x402 library: fix adapters | 2026-12-14 |
-| `wo-20261214-a5e1d2f1` | thalamic | drafted | x402 library: fix adapters | 2026-12-14 |
+| `wo-20261130-69a7acfd` | thalamic | drafted | x402 library: fix health | 2026-11-30 |
+| `wo-20261130-c39958a5` | thalamic | drafted | x402: new endpoint robots-txt-check | 2026-11-30 |
+| `wo-20261207-fc96302f` | thalamic | drafted | x402: new endpoint url-metadata-preview | 2026-12-07 |
+| `wo-20261212-307c8e60` | thalamic | drafted | Intention: grounding study — small model + PLEXUS vs large model alone | 2026-12-12 |
 | `wo-20261214-c7b119e8` | thalamic | drafted | x402: new endpoint currency-convert | 2026-12-14 |
-| `wo-20261213-988f58a4` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-4265beb7` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-138b6d07` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-5a352775` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-8b75e0a5` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-572f831d` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-dbbbeed9` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-6bb4e3c6` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-a2522906` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-e0ffc579` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-34d76c5d` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-8937cea3` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-0f1aeb41` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-4257e350` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-4e11ade8` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-8063bf6c` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-ba333aa7` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-1d47032a` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
-| `wo-20261213-c0edb858` | thalamic | drafted | x402 library: fix adapters | 2026-12-13 |
+| `wo-20261216-8f08c8d3` | thalamic | drafted | x402 library: fix adapters | 2026-12-16 |
+| `wo-20261220-0fb24847` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-203e86f5` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-26932ffb` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-3d2e4e44` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-523cd8e8` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-538a310f` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-637ee990` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-6e180040` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-7ae567a5` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-7c586036` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-7d9fcce8` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-7f5b347a` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-8bbd181e` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-9aafcaab` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-a3cf58e6` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-bdbab294` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-c6b22712` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-cc207311` | thalamic | drafted | Yokoten: environment fix from gregore | 2026-12-20 |
+| `wo-20261220-cccbb521` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-cef1c6cf` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261220-e9cb4e9b` | thalamic | drafted | x402 library: fix adapters | 2026-12-20 |
+| `wo-20261221-0b39c1ca` | thalamic | drafted | x402 library: fix adapters | 2026-12-21 |
+| `wo-20261221-5ca9468e` | thalamic | drafted | x402 library: fix adapters | 2026-12-21 |
+| `wo-20261221-5cf7958e` | thalamic | drafted | x402 library: fix adapters | 2026-12-21 |
+| `wo-20261221-819d05fc` | thalamic | drafted | x402 library: fix adapters | 2026-12-21 |
 
 ### Receipts
 
@@ -132,6 +61,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-21 `wo-20261221-3206309c` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#30](https://github.com/duke-of-beans/plexus-private/pull/30) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-19 `wo-20261201-d28b1749` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#20](https://github.com/duke-of-beans/plexus-private/pull/20) · merged, checks green, deployed
 - 2026-12-19 `wo-20261219-03d91e40` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#29](https://github.com/duke-of-beans/plexus-private/pull/29) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-18 `wo-20261218-46512bcf` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#28](https://github.com/duke-of-beans/plexus-private/pull/28) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
@@ -141,6 +71,24 @@ None.
 - 2026-12-14 `wo-20261214-291736bf` **x402 weekly pricing: 121 prices** (thalamic) — [duke-of-beans/plexus-private#25](https://github.com/duke-of-beans/plexus-private/pull/25) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-14 `wo-20261212-2fa6dae1` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#24](https://github.com/duke-of-beans/plexus-private/pull/24) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-12 `wo-20261207-8977ddde` **x402 weekly pricing: 115 prices** (thalamic) — [duke-of-beans/plexus-private#23](https://github.com/duke-of-beans/plexus-private/pull/23) · merged, checks green, deployed
+- 2026-12-12 `wo-20261204-13b008d9` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#21](https://github.com/duke-of-beans/plexus-private/pull/21) · merged, checks green, deployed
+- 2026-12-12 `wo-20261206-4695383e` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#22](https://github.com/duke-of-beans/plexus-private/pull/22) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-841be595` **x402 weekly pricing: 325 prices** (thalamic) — [duke-of-beans/plexus-private#18](https://github.com/duke-of-beans/plexus-private/pull/18) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-68810962` **x402 weekly pricing: 2 prices** (thalamic) — [duke-of-beans/plexus-private#19](https://github.com/duke-of-beans/plexus-private/pull/19) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-28d3fe72` **x402 pricing: never report "no change" on an unreadable market** (thalamic) — [duke-of-beans/gregore-private#1307](https://github.com/duke-of-beans/gregore-private/pull/1307) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-6b903c56` **x402 weekly pricing: competitive with a margin floor** (thalamic) — [duke-of-beans/gregore-private#1300](https://github.com/duke-of-beans/gregore-private/pull/1300) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-b5534bdc` **knowledge: x402 registry and expansion** (thalamic) — [duke-of-beans/ops-context#300](https://github.com/duke-of-beans/ops-context/pull/300) · merged, checks green
+- 2026-11-30 `wo-20261130-4fd297ac` **x402 pricing: finish inside its time limit** (thalamic) — [duke-of-beans/gregore-private#1304](https://github.com/duke-of-beans/gregore-private/pull/1304) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-ad3ee021` **x402 registry, delisting, and Greg-led expansion** (thalamic) — [duke-of-beans/gregore-private#1298](https://github.com/duke-of-beans/gregore-private/pull/1298), [duke-of-beans/plexus-private#17](https://github.com/duke-of-beans/plexus-private/pull/17) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-207fcaec` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#15](https://github.com/duke-of-beans/plexus-private/pull/15), [duke-of-beans/plexus-private#16](https://github.com/duke-of-beans/plexus-private/pull/16) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-5525604d` **x402: real root price, GET probes get a 402, MCP metered** (thalamic) — [duke-of-beans/plexus-private#12](https://github.com/duke-of-beans/plexus-private/pull/12) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-2c0ea345` **x402 storefront counters for the GregLite card** (thalamic) — [duke-of-beans/plexus-private#13](https://github.com/duke-of-beans/plexus-private/pull/13), [duke-of-beans/gregore-private#1268](https://github.com/duke-of-beans/gregore-private/pull/1268), [duke-of-beans/plexus-private#14](https://github.com/duke-of-beans/plexus-private/pull/14), [duke-of-beans/gregore-private#1274](https://github.com/duke-of-beans/gregore-private/pull/1274) · merged, checks green, deployed
+- 2026-11-30 `wo-20261130-a0567c60` **Fix PLEXUS public /health hang and monitor crash** (thalamic) — [duke-of-beans/plexus-private#11](https://github.com/duke-of-beans/plexus-private/pull/11) · merged, checks green, deployed
+- 2026-11-28 `wo-20261128-e8fc5bc5` **PLEXUS: ElevenLabs and Stability media adapters (ring 1)** (thalamic) — [duke-of-beans/plexus-private#10](https://github.com/duke-of-beans/plexus-private/pull/10) · merged, checks green, deployed
+- 2026-11-28 `wo-20261125-95ba8739` **Scrapling as PLEXUS fetch layer** (thalamic) — [duke-of-beans/plexus-private#9](https://github.com/duke-of-beans/plexus-private/pull/9) · merged, checks green, deployed
+- 2026-11-22 `wo-20261122-d300f4db` **Unplanned: Add the work-order gate** (thalamic) — [duke-of-beans/Thalamic#7](https://github.com/duke-of-beans/Thalamic/pull/7) · merged, checks green, deployed
+- 2026-11-22 `wo-20261121-82d05e9f` **PLEXUS adapter: Lean 4 provers (Leanstral 1.5, Numina-Lean-Agent, OpenProver) for HIRM and MC** (thalamic) — [duke-of-beans/plexus-private#6](https://github.com/duke-of-beans/plexus-private/pull/6) · merged, checks green, deployed
+- 2026-11-22 `wo-20261121-935928e8` **PLEXUS adapter: Emet investigations (FollowTheMoney, CourtListener, EDGAR) for Tranche and FINE PRINT** (thalamic) — [duke-of-beans/plexus-private#8](https://github.com/duke-of-beans/plexus-private/pull/8) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261201-d28b1749 wo-20261207-8977ddde wo-20261212-2fa6dae1 wo-20261214-10628310 wo-20261214-291736bf wo-20261215-6b1a041f wo-20261217-b6895c8a wo-20261218-46512bcf wo-20261219-03d91e40 -->
+<!-- work-orders:recorded wo-20261121-82d05e9f wo-20261121-935928e8 wo-20261122-d300f4db wo-20261125-95ba8739 wo-20261128-e8fc5bc5 wo-20261130-207fcaec wo-20261130-28d3fe72 wo-20261130-2c0ea345 wo-20261130-4fd297ac wo-20261130-5525604d wo-20261130-68810962 wo-20261130-6b903c56 wo-20261130-841be595 wo-20261130-a0567c60 wo-20261130-ad3ee021 wo-20261130-b5534bdc wo-20261201-d28b1749 wo-20261204-13b008d9 wo-20261206-4695383e wo-20261207-8977ddde wo-20261212-2fa6dae1 wo-20261214-10628310 wo-20261214-291736bf wo-20261215-6b1a041f wo-20261217-b6895c8a wo-20261218-46512bcf wo-20261219-03d91e40 wo-20261221-3206309c -->
 <!-- work-orders:end -->
