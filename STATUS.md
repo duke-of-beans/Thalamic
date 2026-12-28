@@ -2,12 +2,12 @@
 
 Status: infra
 Last Updated: 2026-12-28
-Last Recorded: wo-20261228-c133cb25 — x402 library: fix adapters
+Last Recorded: wo-20261228-40fd628d — x402 weekly pricing: 138 prices
 
 <!-- work-orders:begin (generated from portfolio.orders by the record step; edits inside this block are overwritten) -->
 ## Work orders
 
-_Generated 2026-12-28T09:37:59.874Z from the work-order store. Done means verified and recorded; the live view is GregLite._
+_Generated 2026-12-28T17:25:04.621Z from the work-order store. Done means verified and recorded; the live view is GregLite._
 
 **Project:** thalamic (Thalamic / PLEXUS, infra)
 
@@ -82,6 +82,7 @@ Nothing.
 | `wo-20261224-b8e09073` | thalamic | drafted | x402 library: fix adapters | 2026-12-24 |
 | `wo-20261224-f3ae7791` | thalamic | drafted | x402 library: fix adapters | 2026-12-24 |
 | `wo-20261224-f3cef0b5` | thalamic | drafted | x402 library: fix adapters | 2026-12-24 |
+| `wo-20261228-6b921beb` | thalamic | drafted | x402: new endpoint markdown-to-plain-text | 2026-12-28 |
 
 ### Receipts
 
@@ -93,6 +94,7 @@ None.
 
 ### Recently recorded (last 30 days)
 
+- 2026-12-28 `wo-20261228-40fd628d` **x402 weekly pricing: 138 prices** (thalamic) — [duke-of-beans/plexus-private#39](https://github.com/duke-of-beans/plexus-private/pull/39) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-28 `wo-20261228-c133cb25` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#38](https://github.com/duke-of-beans/plexus-private/pull/38) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-27 `wo-20261227-29f47bdb` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#37](https://github.com/duke-of-beans/plexus-private/pull/37) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
 - 2026-12-26 `wo-20261226-9940a4c8` **x402 library: fix adapters** (thalamic) — [duke-of-beans/plexus-private#36](https://github.com/duke-of-beans/plexus-private/pull/36) · merged, checks green, deployed; not watched: the order named no monitors (G8), so real use was not checked
@@ -126,5 +128,5 @@ None.
 - 2026-11-30 `wo-20261130-a0567c60` **Fix PLEXUS public /health hang and monitor crash** (thalamic) — [duke-of-beans/plexus-private#11](https://github.com/duke-of-beans/plexus-private/pull/11) · merged, checks green, deployed
 - 2026-11-28 `wo-20261128-e8fc5bc5` **PLEXUS: ElevenLabs and Stability media adapters (ring 1)** (thalamic) — [duke-of-beans/plexus-private#10](https://github.com/duke-of-beans/plexus-private/pull/10) · merged, checks green, deployed
 
-<!-- work-orders:recorded wo-20261128-e8fc5bc5 wo-20261130-207fcaec wo-20261130-28d3fe72 wo-20261130-2c0ea345 wo-20261130-4fd297ac wo-20261130-5525604d wo-20261130-68810962 wo-20261130-6b903c56 wo-20261130-841be595 wo-20261130-a0567c60 wo-20261130-ad3ee021 wo-20261130-b5534bdc wo-20261201-d28b1749 wo-20261204-13b008d9 wo-20261206-4695383e wo-20261207-8977ddde wo-20261212-2fa6dae1 wo-20261214-10628310 wo-20261214-291736bf wo-20261215-6b1a041f wo-20261217-b6895c8a wo-20261218-46512bcf wo-20261219-03d91e40 wo-20261221-3206309c wo-20261221-c1f12224 wo-20261222-cd6d4f93 wo-20261223-4e117ccc wo-20261224-4f8fa3b4 wo-20261225-25c2a446 wo-20261226-9940a4c8 wo-20261227-29f47bdb wo-20261228-c133cb25 -->
+<!-- work-orders:recorded wo-20261128-e8fc5bc5 wo-20261130-207fcaec wo-20261130-28d3fe72 wo-20261130-2c0ea345 wo-20261130-4fd297ac wo-20261130-5525604d wo-20261130-68810962 wo-20261130-6b903c56 wo-20261130-841be595 wo-20261130-a0567c60 wo-20261130-ad3ee021 wo-20261130-b5534bdc wo-20261201-d28b1749 wo-20261204-13b008d9 wo-20261206-4695383e wo-20261207-8977ddde wo-20261212-2fa6dae1 wo-20261214-10628310 wo-20261214-291736bf wo-20261215-6b1a041f wo-20261217-b6895c8a wo-20261218-46512bcf wo-20261219-03d91e40 wo-20261221-3206309c wo-20261221-c1f12224 wo-20261222-cd6d4f93 wo-20261223-4e117ccc wo-20261224-4f8fa3b4 wo-20261225-25c2a446 wo-20261226-9940a4c8 wo-20261227-29f47bdb wo-20261228-40fd628d wo-20261228-c133cb25 -->
 <!-- work-orders:end -->
